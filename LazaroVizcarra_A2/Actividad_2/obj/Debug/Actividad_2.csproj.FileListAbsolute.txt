@@ -1,0 +1,14 @@
+C:\Users\lvizc\source\repos\LazaroVizcarra_A2\Actividad_2\bin\Debug\Actividad_2.exe.config
+C:\Users\lvizc\source\repos\LazaroVizcarra_A2\Actividad_2\bin\Debug\Actividad_2.exe
+C:\Users\lvizc\source\repos\LazaroVizcarra_A2\Actividad_2\bin\Debug\Actividad_2.pdb
+C:\Users\lvizc\source\repos\LazaroVizcarra_A2\Actividad_2\obj\Debug\Actividad_2.csproj.AssemblyReference.cache
+C:\Users\lvizc\source\repos\LazaroVizcarra_A2\Actividad_2\obj\Debug\Actividad_2.InformacionPersonal.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A2\Actividad_2\obj\Debug\Actividad_2.Login.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A2\Actividad_2\obj\Debug\Actividad_2.Menu.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A2\Actividad_2\obj\Debug\Actividad_2.Operaciones.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A2\Actividad_2\obj\Debug\Actividad_2.Properties.Resources.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A2\Actividad_2\obj\Debug\Actividad_2.Saludo.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A2\Actividad_2\obj\Debug\Actividad_2.csproj.GenerateResource.cache
+C:\Users\lvizc\source\repos\LazaroVizcarra_A2\Actividad_2\obj\Debug\Actividad_2.csproj.CoreCompileInputs.cache
+C:\Users\lvizc\source\repos\LazaroVizcarra_A2\Actividad_2\obj\Debug\Actividad_2.exe
+C:\Users\lvizc\source\repos\LazaroVizcarra_A2\Actividad_2\obj\Debug\Actividad_2.pdb
